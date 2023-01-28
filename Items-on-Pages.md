@@ -5,7 +5,7 @@ textbox for subreddit (text box) - Xialin\
 enter (button) - Symone\
 loading animation (?) - Allison
 
-### Other Page
+### Results Page
 toxicity level results display (container)\
 Percentage (container)\
 reset (button) - Symone\
