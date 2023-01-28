@@ -4,7 +4,7 @@ Create Streamlit App - model after armia's
 concept
 * Modify wireframe to suit our needs
 1. research best practices and best looking wireframes
--- Split wireframe into to 2 parts: search page and results page.
+- Split wireframe into to 2 parts: search page and results page.
 - read documentation to familiarize ourselves with functionality that is possible with Streamlit
 1. this includes looking at other people's codes for "inspiration"
 - have someone(s) work with backend to determine what we can and cannot obtain, and how can we interface their results with our app.
